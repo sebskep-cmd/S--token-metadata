@@ -1,10 +1,10 @@
 {
   "name": "S squared",
   "symbol": "S²",
-  "description": "Jeton officiel S² (Solana Square). Un projet axé sur la clarté géométrique, la structure et le développement communautaire sur la blockchain Solana.",
+  "description": "S² est un jeton communautaire conçu pour l’écosystème Solana, inspiré par la précision géométrique et l’énergie Web3 moderne.",
   "image": "https://raw.githubusercontent.com/sebskep-cmd/S2-token-metadata/main/S%C2%B2%20(S%20Squared).png",
   "attributes": [
-    { "trait_type": "Project", "value": "Solana Square" },
+    { "trait_type": "Project", "value": "S²" },
     { "trait_type": "Category", "value": "Community Token" }
   ],
   "properties": {
